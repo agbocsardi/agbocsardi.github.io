@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.waffle.android",
+      "sha256_cert_fingerprints": ["82:BB:BE:1C:E0:86:34:C0:BD:AC:9F:2E:6F:16:63:D2:F2:22:59:7F:E7:66:72:CF:77:5D:31:C7:33:A5:E2:1C"]
+    }
+  }
+]
